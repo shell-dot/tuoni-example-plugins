@@ -91,6 +91,12 @@ body:
       label: "Optional: the build story"
       description: Which tools helped? What did you learn? Any useful prompts or entertaining detours?
 
+  - type: textarea
+    id: anything-else
+    attributes:
+      label: Anything else?
+      description: Everything else that didn't fit into the other boxes.
+
   - type: checkboxes
     id: checklist
     attributes:
