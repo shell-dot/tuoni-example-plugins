@@ -17,6 +17,7 @@ Each plugin consists of two parts:
 - [Plugins](#plugins)
 - [Skeleton Templates](#skeleton-templates)
 - [Create a Plugin from a Template](#create-a-plugin-from-a-template)
+- [License](#license)
 
 ## Getting Started
 
@@ -336,6 +337,10 @@ another project, and these skills do not create plugins automatically.
 
 The routing skills remain visible even with an empty workspace; their checks
 prevent plugin work until a valid target is established.
+
+## License
+
+This repository is licensed under the [MIT License](LICENSE).
 
 ---
 

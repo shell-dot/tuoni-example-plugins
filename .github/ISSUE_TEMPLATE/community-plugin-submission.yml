@@ -1,0 +1,102 @@
+name: Community Plugin Submission
+description: Submit your Tuoni plugin to the Advent of Tuoni Plugins community event.
+title: "[Community Plugin]: "
+labels: ["community-plugin-submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for building something for the Tuoni community! 🎄
+
+        Fill in the details below so others can find, build and try your plugin.
+        Please share your entry in Discord too so the community can give feedback.
+
+  - type: input
+    id: plugin-name
+    attributes:
+      label: Plugin name
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What does it do?
+      description: Describe the problem it solves in 1-3 sentences.
+    validations:
+      required: true
+
+  - type: input
+    id: authors
+    attributes:
+      label: Author or team
+      description: GitHub username(s) and a Discord handle for questions.
+    validations:
+      required: true
+
+  - type: input
+    id: repository
+    attributes:
+      label: Public source repository
+      description: Link to the repository. Include the plugin directory if it is part of a larger repo.
+      placeholder: https://github.com/<user>/<repo>
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Version submitted for judging
+      description: Full commit SHA, plus a release or tag link if available.
+    validations:
+      required: true
+
+  - type: input
+    id: license
+    attributes:
+      label: MIT licence
+      description: Link to the plugin's `LICENSE` file.
+    validations:
+      required: true
+
+  - type: textarea
+    id: setup
+    attributes:
+      label: How to build, install and try it
+      description: Link to the README instructions. Include the Tuoni version and operating system(s) you tested.
+    validations:
+      required: true
+
+  - type: textarea
+    id: demo
+    attributes:
+      label: Demo
+      description: A short video, GIF or screenshots showing the plugin working. You can drag and drop files here.
+    validations:
+      required: true
+
+  - type: textarea
+    id: limitations
+    attributes:
+      label: Dependencies and known limitations
+      description: Anything someone should know before trying it.
+
+  - type: textarea
+    id: build-story
+    attributes:
+      label: "Optional: the build story"
+      description: Which tools helped? What did you learn? Any useful prompts or entertaining detours?
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Entry checklist
+      options:
+        - label: The complete plugin source is public and licensed under MIT.
+          required: true
+        - label: The README explains how to build, install and use the plugin.
+          required: true
+        - label: I have tested the submitted version and documented how to reproduce the demo.
+          required: true
+        - label: Reused code and dependencies are credited.
+          required: true
